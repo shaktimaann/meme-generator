@@ -146,3 +146,11 @@ main {
     grid-column: 1 / -1;
     padding: 10px;
 }
+
+
+.form input {
+    padding: 10px;
+}
+
+
+
